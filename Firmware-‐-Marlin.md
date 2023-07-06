@@ -12,3 +12,26 @@ Agora o código é capaz de atribuir os comandos às portas correspondentes. Nã
 #define X_DRIVER_TYPE  A4988
 #define Y_DRIVER_TYPE  A4988
 ```
+Precisamos então colocar os pinos onde serão conectados os endstops. Olhando em Marlin->src->pins->linux, encontramos o arquivo pins_RAMPS_LINUX.h, one podemos acessar o número dos pinos:
+```C
+//
+// Limit Switches
+//
+#define X_MIN_PIN                              3
+#ifndef X_MAX_PIN
+  #define X_MAX_PIN                            2
+#endif
+#define Y_MIN_PIN                             14
+#define Y_MAX_PIN                             15
+#define Z_MIN_PIN                             18
+#define Z_MAX_PIN                             19
+```
+Conhecendo esses, valores, devemos completar a seguinte linha de código como mostrado
+```C
+#define USE_XMIN_PLUG 3
+#define USE_YMIN_PLUG 14
+#define USE_ZMIN_PLUG 18
+```
+
+## Configuration_adv.h
+Aqui podemos ajustar os microsteps, que é quando a placa é capaz de enviar menos corrente para o motor de forma a fazer com que ele gire menos do que o usual, provocando uma melhor resolução para o movimento.
