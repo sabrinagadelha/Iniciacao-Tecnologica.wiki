@@ -26,7 +26,7 @@ Precisamos então colocar os pinos onde serão conectados os endstops. Olhando e
 #define Z_MIN_PIN                             18
 #define Z_MAX_PIN                             19
 ```
-Conhecendo esses, valores, devemos completar a seguinte linha de código como mostrado
+Conhecendo esses valores, devemos completar a seguinte linha de código como mostrado
 ```C
 #define USE_XMIN_PLUG 3
 #define USE_YMIN_PLUG 14
