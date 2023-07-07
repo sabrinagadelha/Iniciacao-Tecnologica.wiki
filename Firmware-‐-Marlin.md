@@ -32,6 +32,13 @@ Conhecendo esses valores, devemos completar a seguinte linha de código como mos
 #define USE_YMIN_PLUG 14
 #define USE_ZMIN_PLUG 18
 ```
-
+Como nossos endstops já vem com seus próprios resistores pull-up, precisamos desabilitar a atuação dos resistores do arduino. É preciso comentar a constante `ENDSTOPPULLUPS` e mudar as seguintes constantes para `true`:
+```C
+#define X_MIN_ENDSTOP_INVERTING true  
+#define Y_MIN_ENDSTOP_INVERTING true 
+#define Z_MIN_ENDSTOP_INVERTING true
+```
+Isso significa que o marlin vai ler o botão como pressionado quando seu valor estiver em 0.
+Agora precisamos ajustar as configurações dos nossos motores. Aqui precisaremos medir a quantidade de passos que o mototr precisa dar para andar um milímetro.
 ## Configuration_adv.h
 Aqui podemos ajustar os microsteps, que é quando a placa é capaz de enviar menos corrente para o motor de forma a fazer com que ele gire menos do que o usual, provocando uma melhor resolução para o movimento.
