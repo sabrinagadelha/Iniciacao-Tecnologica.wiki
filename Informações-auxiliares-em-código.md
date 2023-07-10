@@ -1,0 +1,1 @@
+Aqui vou colocar algumas informações que não estão diretamente relacionadas à programação do plugin, mas que podem ajudar.
