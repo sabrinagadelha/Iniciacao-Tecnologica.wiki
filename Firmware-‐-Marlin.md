@@ -68,7 +68,7 @@ Mais uma vez os dois últimos valores não têm importância. Agora precisamos i
 #define DEFAULT_RETRACT_ACCELERATION  1    
 #define DEFAULT_TRAVEL_ACCELERATION   1
 ```
-A primeira e a terceira linha se referam a movimentos em X e em Y, já a segunda linha se refere a movimentos o extrusor apenas, então ela não nos importa. SOBRE O JERK: ???????????????
+A primeira e a terceira linha se referam a movimentos em X e em Y, já a segunda linha se refere a movimentos o extrusor apenas, então ela não nos importa.
 Mais abaixo, podemos selecionar a opção de desabilitar o motor do eixo z e do extrusor, apenas trocando para `true` o valor de `DISABLE_Z` e `DISABLE_E` 
 ```
 #define DISABLE_X false
